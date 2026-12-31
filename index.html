@@ -5,17 +5,63 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Theo, outils simples en français</title>
-    <meta name="description" content="Les projets de Theo : Homet, Oqilo et Claude-phone." />
+    <meta
+      name="description"
+      content="Tableau de bord pour homelab, liste de courses partagée et téléphone relié à Claude Code : les projets de Theo, en français."
+    />
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Ccircle cx='5' cy='5' r='4' fill='%23E8A33D'/%3E%3C/svg%3E"
     />
     <link rel="stylesheet" href="assets/style.css?v=069cd137" />
+    <link rel="preload" href="assets/schibsted-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/geist-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="apple-touch-icon" href="assets/icone-180.png?v=26532d6b" />
+    <link rel="canonical" href="https://theolanles.github.io/TheoLanles/" />
     <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
     <meta property="og:title" content="Theo, outils simples en français" />
-    <meta property="og:description" content="Homet, Oqilo et Claude-phone." />
+    <meta
+      property="og:description"
+      content="Tableau de bord pour homelab, liste de courses partagée et téléphone relié à Claude Code : les projets de Theo, en français."
+    />
     <meta property="og:url" content="https://theolanles.github.io/TheoLanles/" />
-    <script src="assets/app.js?v=4292c624" defer></script>
+    <meta property="og:image" content="https://theolanles.github.io/TheoLanles/assets/partage.png?v=21d3992c" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Theo. Je fabrique des outils simples, en français" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Theo",
+        "url": "https://theolanles.github.io/TheoLanles/",
+        "sameAs": ["https://github.com/TheoLanles"]
+      }
+    </script>
+    <noscript
+      ><style>
+        .ix .pn {
+          position: static;
+          display: block;
+          width: auto;
+          visibility: visible;
+          opacity: 1;
+        }
+        .ix .in > * {
+          opacity: 1;
+          transform: none;
+        }
+        .ix li {
+          width: auto;
+        }
+      </style></noscript
+    >
+    <script src="assets/app.js?v=e04dafab" defer></script>
   </head>
   <body>
     <header class="wrap top">
@@ -25,19 +71,25 @@
     <main>
       <ul class="wrap ix">
         <li class="on">
-          <button aria-expanded="true">Homet<i></i></button>
-          <div class="pn">
+          <button aria-controls="projet-1" aria-expanded="true">Homet<i></i></button>
+          <div class="pn" id="projet-1">
             <div class="in">
               <div class="v stage pc">
                 <div class="win">
                   <div class="bar"><i></i><i></i><i></i></div>
-                  <picture
-                    ><source media="(prefers-color-scheme: dark)" srcset="assets/homet-pc-dark.webp?v=a36425e3" />
+                  <picture>
+                    <source
+                      media="(prefers-color-scheme: dark)"
+                      srcset="assets/homet-1120-dark.webp?v=3b6fe408 1120w, assets/homet-1760-dark.webp?v=f3807c52 1760w"
+                      sizes="(max-width: 520px) 560px, 640px" />
                     <img
-                      src="assets/homet-pc-light.webp?v=c3875d9f"
+                      src="assets/homet-1760-light.webp?v=c99eb2a3"
+                      srcset="assets/homet-1120-light.webp?v=495cd2e1 1120w, assets/homet-1760-light.webp?v=c99eb2a3 1760w"
+                      sizes="(max-width: 520px) 560px, 640px"
                       alt="Homet sur ordinateur : applis du homelab rangées par catégorie, avec état et latence"
-                      width="2112"
-                      height="1248"
+                      width="1760"
+                      height="1040"
+                      fetchpriority="high"
                   /></picture>
                 </div>
               </div>
@@ -55,14 +107,25 @@
           </div>
         </li>
         <li>
-          <button aria-expanded="false">Oqilo<i></i></button>
-          <div class="pn">
+          <button aria-controls="projet-2" aria-expanded="false">Oqilo<i></i></button>
+          <div class="pn" id="projet-2">
             <div class="in">
               <div class="v stage">
                 <div class="cel">
-                  <picture
-                    ><source media="(prefers-color-scheme: dark)" srcset="assets/oqilo-dark.webp?v=d1f0cd69" />
-                    <img src="assets/oqilo-light.webp?v=b75f7545" alt="Oqilo : liste de courses rangée par rayon" width="780" height="1688"
+                  <picture>
+                    <source
+                      media="(prefers-color-scheme: dark)"
+                      srcset="assets/oqilo-500-dark.webp?v=ddf3719c 500w, assets/oqilo-740-dark.webp?v=42b1a9cd 740w"
+                      sizes="242px" />
+                    <img
+                      src="assets/oqilo-740-light.webp?v=1c210f7e"
+                      srcset="assets/oqilo-500-light.webp?v=2752248b 500w, assets/oqilo-740-light.webp?v=1c210f7e 740w"
+                      sizes="242px"
+                      alt="Oqilo : liste de courses rangée par rayon"
+                      width="740"
+                      height="1601"
+                      loading="lazy"
+                      decoding="async"
                   /></picture>
                 </div>
               </div>
@@ -77,8 +140,8 @@
           </div>
         </li>
         <li>
-          <button aria-expanded="false">Claude-phone<i></i></button>
-          <div class="pn">
+          <button aria-controls="projet-3" aria-expanded="false">Claude-phone<i></i></button>
+          <div class="pn" id="projet-3">
             <div class="in">
               <div class="v">
                 <svg class="tel" viewBox="0 0 480 384" role="img" aria-label="Téléphone de bureau : Claude appelle depuis homet/main">

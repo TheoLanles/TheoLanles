@@ -40,4 +40,9 @@
   wide.addEventListener("change", () => {
     if (wide.matches && !document.querySelector(".ix .on")) open(items[0]);
   });
+
+  // Une fois la page affichée, charge les captures cachées pour qu'elles soient prêtes à l'ouverture.
+  addEventListener("load", () => {
+    for (const image of document.querySelectorAll('img[loading="lazy"]')) image.loading = "eager";
+  });
 }
