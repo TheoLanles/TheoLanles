@@ -230,9 +230,6 @@ footer .wrap {
 .v {
   margin-bottom: 24px;
 }
-.v .cel {
-  width: 200px;
-}
 .v .tel {
   width: min(100%, 380px);
 }
@@ -263,16 +260,6 @@ footer .wrap {
     height: 352px;
     display: flex;
     align-items: center;
-  }
-  .v .cel {
-    height: 352px;
-    overflow: hidden;
-    width: 260px;
-    border-radius: 36px 36px 0 0;
-    padding-bottom: 0;
-  }
-  .v .cel img {
-    border-radius: 28px 28px 0 0;
   }
   .v .tel {
     width: 400px;
@@ -344,4 +331,25 @@ footer .wrap {
 }
 .on button i {
   transform: none;
+}
+
+/* Oqilo : le téléphone est centré sur un fond et dépasse volontairement en bas. */
+.v.stage {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 352px;
+  padding-top: 48px;
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--up);
+}
+.stage .cel {
+  flex: none;
+  width: 256px;
+  padding: 7px;
+  border-radius: 34px;
+}
+.stage .cel img {
+  border-radius: 27px;
 }
