@@ -26,112 +26,119 @@
         <li class="on">
           <button aria-expanded="true">Homet<i></i></button>
           <div class="pn">
-            <div class="v">
-              <div class="win">
-                <picture
-                  ><source media="(prefers-color-scheme: dark)" srcset="assets/homet-dark.webp" />
-                  <img
-                    src="assets/homet-light.webp"
-                    alt="Homet : applis du homelab rangées par catégorie, avec état et latence"
-                    width="2000"
-                    height="911"
-                /></picture>
+            <div class="in">
+              <div class="v">
+                <div class="win">
+                  <picture
+                    ><source media="(prefers-color-scheme: dark)" srcset="assets/homet-dark.webp" />
+                    <img
+                      src="assets/homet-light.webp"
+                      alt="Homet : applis du homelab rangées par catégorie, avec état et latence"
+                      width="2000"
+                      height="911"
+                  /></picture>
+                </div>
               </div>
+              <h2>Les applis du homelab sur une seule page</h2>
+              <p class="mu d">
+                Chaque appli affiche son état et sa latence. On les ouvre au clavier avec Ctrl K, ou on laisse le tableau tourner sur un
+                écran mural.
+              </p>
+              <p class="tech">Go, JavaScript, un seul binaire</p>
+              <p class="links">
+                <a href="https://github.com/TheoLanles/Homet">Voir le code</a
+                ><a href="https://github.com/TheoLanles/Homet/releases">Télécharger</a>
+              </p>
             </div>
-            <h2>Les applis du homelab sur une seule page</h2>
-            <p class="mu d">
-              Chaque appli affiche son état et sa latence. On les ouvre au clavier avec Ctrl K, ou on laisse le tableau tourner sur un écran
-              mural.
-            </p>
-            <p class="tech">Go, JavaScript, un seul binaire</p>
-            <p class="links">
-              <a href="https://github.com/TheoLanles/Homet">Voir le code</a
-              ><a href="https://github.com/TheoLanles/Homet/releases">Télécharger</a>
-            </p>
           </div>
         </li>
         <li>
           <button aria-expanded="false">Oqilo<i></i></button>
           <div class="pn">
-            <div class="v">
-              <div class="cel">
-                <picture
-                  ><source media="(prefers-color-scheme: dark)" srcset="assets/oqilo-dark.webp" />
-                  <img src="assets/oqilo-light.webp" alt="Oqilo : liste de courses rangée par rayon" width="780" height="1600"
-                /></picture>
+            <div class="in">
+              <div class="v">
+                <div class="cel">
+                  <picture
+                    ><source media="(prefers-color-scheme: dark)" srcset="assets/oqilo-dark.webp" />
+                    <img src="assets/oqilo-light.webp" alt="Oqilo : liste de courses rangée par rayon" width="780" height="1600"
+                  /></picture>
+                </div>
               </div>
+              <h2>Les courses de la famille, sur la même liste</h2>
+              <p class="mu d">
+                Les articles se rangent par rayon et la liste se met à jour chez tout le monde. En magasin, elle reste utilisable sans
+                réseau.
+              </p>
+              <p class="tech">React Native, TypeScript, Go, SQLite</p>
+              <p class="links"><a href="https://github.com/TheoLanles/Oqilo">Voir le code</a></p>
             </div>
-            <h2>Les courses de la famille, sur la même liste</h2>
-            <p class="mu d">
-              Les articles se rangent par rayon et la liste se met à jour chez tout le monde. En magasin, elle reste utilisable sans réseau.
-            </p>
-            <p class="tech">React Native, TypeScript, Go, SQLite</p>
-            <p class="links"><a href="https://github.com/TheoLanles/Oqilo">Voir le code</a></p>
           </div>
         </li>
         <li>
           <button aria-expanded="false">claude-phone<i></i></button>
           <div class="pn">
-            <div class="v">
-              <svg class="tel" viewBox="0 0 480 384" role="img" aria-label="Téléphone de bureau : Claude appelle depuis homet/main">
-                <rect x="8" y="24" width="464" height="352" rx="28" fill="var(--ph)" />
-                <rect x="40" y="48" width="160" height="304" rx="20" fill="#0000002e" />
-                <path
-                  d="M72 8h96a24 24 0 0 1 24 24v44a24 24 0 0 1-24 24h-4a12 12 0 0 0-12 12v152a12 12 0 0 0 12 12h4a24 24 0 0 1 24 24v44a24 24 0 0 1-24 24H72a24 24 0 0 1-24-24V32A24 24 0 0 1 72 8Z"
-                  fill="var(--key)"
-                />
-                <g fill="#0000004d">
-                  <circle cx="104" cy="54" r="3" />
-                  <circle cx="120" cy="54" r="3" />
-                  <circle cx="136" cy="54" r="3" />
-                  <circle cx="112" cy="322" r="3" />
-                  <circle cx="128" cy="322" r="3" />
-                </g>
-                <rect x="224" y="56" width="224" height="112" rx="10" fill="#dce8d2" />
-                <g fill="#1e2a1c" font-family="Geist Mono,monospace">
-                  <text x="240" y="88" font-size="17">Claude appelle</text>
-                  <text x="240" y="114" font-size="14">homet/main</text>
-                  <path d="M240 130h192v1H240z" opacity=".3" />
-                  <text x="240" y="152" font-size="12">Répondre</text>
-                  <text x="432" y="152" font-size="12" text-anchor="end">Refuser</text>
-                </g>
-                <circle cx="436" cy="40" r="6" fill="#e5484d" />
-                <rect x="264" y="186" width="52" height="34" rx="7" fill="var(--key)" />
-                <text x="290" y="209" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">1</text>
-                <rect x="326" y="186" width="52" height="34" rx="7" fill="var(--key)" />
-                <text x="352" y="209" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">2</text>
-                <rect x="388" y="186" width="52" height="34" rx="7" fill="var(--key)" />
-                <text x="414" y="209" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">3</text>
-                <rect x="264" y="230" width="52" height="34" rx="7" fill="var(--key)" />
-                <text x="290" y="253" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">4</text>
-                <rect x="326" y="230" width="52" height="34" rx="7" fill="var(--key)" />
-                <text x="352" y="253" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">5</text>
-                <rect x="388" y="230" width="52" height="34" rx="7" fill="var(--key)" />
-                <text x="414" y="253" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">6</text>
-                <rect x="264" y="274" width="52" height="34" rx="7" fill="var(--key)" />
-                <text x="290" y="297" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">7</text>
-                <rect x="326" y="274" width="52" height="34" rx="7" fill="var(--key)" />
-                <text x="352" y="297" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">8</text>
-                <rect x="388" y="274" width="52" height="34" rx="7" fill="var(--key)" />
-                <text x="414" y="297" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">9</text>
-                <rect x="264" y="318" width="52" height="34" rx="7" fill="var(--key)" />
-                <text x="290" y="341" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">*</text>
-                <rect x="326" y="318" width="52" height="34" rx="7" fill="var(--key)" />
-                <text x="352" y="341" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">0</text>
-                <rect x="388" y="318" width="52" height="34" rx="7" fill="var(--key)" />
-                <text x="414" y="341" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">#</text>
-              </svg>
+            <div class="in">
+              <div class="v">
+                <svg class="tel" viewBox="0 0 480 384" role="img" aria-label="Téléphone de bureau : Claude appelle depuis homet/main">
+                  <rect x="8" y="24" width="464" height="352" rx="28" fill="var(--ph)" />
+                  <rect x="40" y="48" width="160" height="304" rx="20" fill="#0000002e" />
+                  <path
+                    d="M72 8h96a24 24 0 0 1 24 24v44a24 24 0 0 1-24 24h-4a12 12 0 0 0-12 12v152a12 12 0 0 0 12 12h4a24 24 0 0 1 24 24v44a24 24 0 0 1-24 24H72a24 24 0 0 1-24-24V32A24 24 0 0 1 72 8Z"
+                    fill="var(--key)"
+                  />
+                  <g fill="#0000004d">
+                    <circle cx="104" cy="54" r="3" />
+                    <circle cx="120" cy="54" r="3" />
+                    <circle cx="136" cy="54" r="3" />
+                    <circle cx="112" cy="322" r="3" />
+                    <circle cx="128" cy="322" r="3" />
+                  </g>
+                  <rect x="224" y="56" width="224" height="112" rx="10" fill="#dce8d2" />
+                  <g fill="#1e2a1c" font-family="Geist Mono,monospace">
+                    <text x="240" y="88" font-size="17">Claude appelle</text>
+                    <text x="240" y="114" font-size="14">homet/main</text>
+                    <path d="M240 130h192v1H240z" opacity=".3" />
+                    <text x="240" y="152" font-size="12">Répondre</text>
+                    <text x="432" y="152" font-size="12" text-anchor="end">Refuser</text>
+                  </g>
+                  <circle cx="436" cy="40" r="6" fill="#e5484d" />
+                  <rect x="264" y="186" width="52" height="34" rx="7" fill="var(--key)" />
+                  <text x="290" y="209" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">1</text>
+                  <rect x="326" y="186" width="52" height="34" rx="7" fill="var(--key)" />
+                  <text x="352" y="209" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">2</text>
+                  <rect x="388" y="186" width="52" height="34" rx="7" fill="var(--key)" />
+                  <text x="414" y="209" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">3</text>
+                  <rect x="264" y="230" width="52" height="34" rx="7" fill="var(--key)" />
+                  <text x="290" y="253" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">4</text>
+                  <rect x="326" y="230" width="52" height="34" rx="7" fill="var(--key)" />
+                  <text x="352" y="253" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">5</text>
+                  <rect x="388" y="230" width="52" height="34" rx="7" fill="var(--key)" />
+                  <text x="414" y="253" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">6</text>
+                  <rect x="264" y="274" width="52" height="34" rx="7" fill="var(--key)" />
+                  <text x="290" y="297" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">7</text>
+                  <rect x="326" y="274" width="52" height="34" rx="7" fill="var(--key)" />
+                  <text x="352" y="297" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">8</text>
+                  <rect x="388" y="274" width="52" height="34" rx="7" fill="var(--key)" />
+                  <text x="414" y="297" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">9</text>
+                  <rect x="264" y="318" width="52" height="34" rx="7" fill="var(--key)" />
+                  <text x="290" y="341" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">*</text>
+                  <rect x="326" y="318" width="52" height="34" rx="7" fill="var(--key)" />
+                  <text x="352" y="341" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">0</text>
+                  <rect x="388" y="318" width="52" height="34" rx="7" fill="var(--key)" />
+                  <text x="414" y="341" text-anchor="middle" fill="#f0f3f6" font-size="16" font-family="Geist,sans-serif">#</text>
+                </svg>
+              </div>
+              <h2>Un vrai téléphone pour parler à Claude Code</h2>
+              <p class="mu d">
+                Claude fait sonner le poste quand il a besoin d’une décision, et la réponse lui revient en texte. La voix ne quitte jamais
+                la machine.
+              </p>
+              <p class="tech">Python, Asterisk, whisper.cpp, Piper</p>
+              <p class="links">
+                <a href="https://github.com/TheoLanles/claude-phone">Voir le code</a
+                ><a href="https://github.com/risingpower/claude-phone">Projet d’origine</a>
+              </p>
             </div>
-            <h2>Un vrai téléphone pour parler à Claude Code</h2>
-            <p class="mu d">
-              Claude fait sonner le poste quand il a besoin d’une décision, et la réponse lui revient en texte. La voix ne quitte jamais la
-              machine.
-            </p>
-            <p class="tech">Python, Asterisk, whisper.cpp, Piper</p>
-            <p class="links">
-              <a href="https://github.com/TheoLanles/claude-phone">Voir le code</a
-              ><a href="https://github.com/risingpower/claude-phone">Projet d’origine</a>
-            </p>
           </div>
         </li>
       </ul>
@@ -143,18 +150,46 @@
     </footer>
     <script>
       {
-        const li = [...document.querySelectorAll(".ix li")],
-          go = (n) =>
-            li.forEach((l) => {
-              l.classList.toggle("on", l === n);
-              l.firstElementChild.setAttribute("aria-expanded", l === n);
-            });
-        li.forEach((l) => {
-          const b = l.firstElementChild;
-          b.onclick = () => go(l);
-          b.onpointerenter = (e) => {
-            if (e.pointerType === "mouse" && innerWidth >= 900) go(l);
+        const items = [...document.querySelectorAll(".ix li")];
+        const wide = matchMedia("(min-width: 900px)");
+        const still = matchMedia("(prefers-reduced-motion: reduce)");
+        let hold = 0;
+
+        // Quand un projet se ferme au-dessus, garde le nom touché à la même place sous le doigt.
+        function keepInPlace(button) {
+          cancelAnimationFrame(hold);
+          const top = button.getBoundingClientRect().top;
+          const end = performance.now() + (still.matches ? 50 : 500);
+          const step = () => {
+            const shift = button.getBoundingClientRect().top - top;
+            if (Math.abs(shift) > 0.5) scrollBy({ top: shift, behavior: "instant" });
+            if (performance.now() < end) hold = requestAnimationFrame(step);
           };
+          hold = requestAnimationFrame(step);
+        }
+        for (const type of ["touchstart", "wheel"]) addEventListener(type, () => cancelAnimationFrame(hold), { passive: true });
+
+        function open(target) {
+          for (const item of items) {
+            item.classList.toggle("on", item === target);
+            item.firstElementChild.setAttribute("aria-expanded", item === target);
+          }
+        }
+
+        for (const item of items) {
+          const button = item.firstElementChild;
+          button.onclick = () => {
+            if (wide.matches) return open(item);
+            keepInPlace(button);
+            open(item.classList.contains("on") ? null : item);
+          };
+          button.onpointerenter = (event) => {
+            if (event.pointerType === "mouse" && wide.matches) open(item);
+          };
+        }
+        // Sur grand écran, il y a toujours un projet affiché.
+        wide.addEventListener("change", () => {
+          if (wide.matches && !document.querySelector(".ix .on")) open(items[0]);
         });
       }
     </script>
