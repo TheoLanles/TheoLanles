@@ -333,7 +333,7 @@ footer .wrap {
   transform: none;
 }
 
-/* Oqilo : le téléphone est centré sur un fond et dépasse volontairement en bas. */
+/* Les captures sont centrées sur un fond et dépassent volontairement en bas. */
 .v.stage {
   display: flex;
   justify-content: center;
@@ -352,4 +352,37 @@ footer .wrap {
 }
 .stage .cel img {
   border-radius: 27px;
+}
+/* Homet : fenêtre d'ordinateur à taille lisible, elle sort du cadre à droite et en bas. */
+.v.pc {
+  justify-content: flex-start;
+  padding: 32px 0 0 32px;
+}
+.pc .win {
+  flex: none;
+  width: 640px;
+}
+.bar {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  height: 28px;
+  padding-inline: 12px;
+  background: var(--up);
+  border-bottom: 1px solid var(--ln);
+}
+.bar i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--mu);
+  opacity: 0.4;
+}
+@media (max-width: 520px) {
+  .v.pc {
+    padding: 24px 0 0 24px;
+  }
+  .pc .win {
+    width: 560px;
+  }
 }
