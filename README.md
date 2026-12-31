@@ -6,3 +6,5 @@
 - [Homet](https://github.com/TheoLanles/Homet), un tableau de bord pour homelab
 - [Oqilo](https://github.com/TheoLanles/Oqilo), une liste de courses partagée en famille
 - [claude-phone](https://github.com/TheoLanles/claude-phone), un téléphone de bureau pour parler à Claude Code
+
+**[Voir mon portfolio](https://theolanles.github.io/TheoLanles/)**
